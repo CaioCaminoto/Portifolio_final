@@ -19,11 +19,13 @@
 }
 
 /* ==================== BASE ==================== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
 /* Rolagem suave ao clicar no menu */
 html {
   scroll-behavior: smooth;
@@ -61,11 +63,19 @@ header {
 section:nth-child(odd) {
   background-color: #F4F4F4;
 }
+/* Espaço interno das seções, pra nada colar nas bordas */
+section {
+  padding: 80px 10%;
+  /* Ao clicar no menu, o título não fica escondido atrás do header fixo */
+  scroll-margin-top: 72px;
+}
 /* Títulos das seções centralizados */
 h2 {
-  font-size: 32px;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.2;
   text-align: center;
-  margin-bottom: 24px;
+  margin-bottom: 40px;
 }
 
 /* ==================== HEADER ==================== */
@@ -175,6 +185,15 @@ nav a:hover {
     flex-direction: column;
     gap: 12px;
   }
+  /* No celular, menos espaço lateral e o header fica mais alto */
+  section {
+    padding: 56px 6%;
+    scroll-margin-top: 120px;
+  }
+  /* Título um pouco menor pra caber bem na tela do celular */
+  h2 {
+    font-size: 34px;
+  }
   nav ul {
     flex-wrap: wrap;
     justify-content: center;
@@ -189,15 +208,14 @@ nav a:hover {
   }
 }
 
-
 /* SEÇÃO 2 ============================================================ */
-
 
 /* ==================== SOBRE MIM ==================== */
 /* Foto à esquerda e texto à direita, centralizados na altura */
 .sobreConteudo {
   display: flex;
   align-items: center;
+  padding: 20px;
   gap: 40px;
 }
 /* Foto com largura fixa de 280px e cantos arredondados; flex-shrink: 0 impede que ela seja espremida pelo texto */
@@ -232,12 +250,15 @@ nav a:hover {
     column-count: 1;
   }
 }
+
 /* SEÇÃO 3 ============================================================ */
+
 /* ==================== PROJETOS ==================== */
+
 /* Seletor agrupado: parágrafos de introdução das seções 3, 5 e 6 centralizados */
 #projetos > p, #interesses > p, #contato > p {
   text-align: center;
-  margin-bottom: 32px;
+  padding: 32px;
 }
 /* Grade de cards usada em Projetos e Interesses */
 /* auto-fit + minmax: cabem quantos cards de no mínimo 260px couberem na tela; no celular vira 1 por linha sozinho */
