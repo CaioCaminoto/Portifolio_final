@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio | Caio Corrêa</title>
+    <link rel="icon" href="imagens/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#inicio">
+        <img src="imagens/logo.svg" alt="Caio Corrêa - voltar ao início" class="logo" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#interesses">Interesses</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Seção hero (1) -->
+      <section id="inicio" class="hero">
+        <div class="heroTexto">
+          <h1>Caio Corrêa</h1>
+          <p class="heroChamada">Este é o meu portfólio. Venha me conhecer!</p>
+          <p>
+            Tenho 17 anos, estou no ensino médio e estudo Desenvolvimento de
+            Sistemas no SENAI. Aqui reuni meus projetos, as coisas que estou
+            aprendendo e um pouco de quem eu sou dentro e fora da tecnologia.
+          </p>
+        </div>
+        <div class="heroBotoes">
+          <a href="#sobre" class="botao">Me conheça</a>
+          <a href="#projetos" class="botao botaoSecundario">Meus projetos</a>
+        </div>
+      </section>
+
+      <!-- Seção sobre mim (2) -->
+      <section id="sobre">
+        <h2>Sobre mim</h2>
+        <div class="sobreConteudo">
+          <img src="imagens/Caio.jpeg" alt="Foto de Caio Corrêa" class="sobreFoto" />
+          <div class="sobreTexto">
+            <p>
+              Meu nome é Caio Araújo Caminoto Corrêa, tenho 17 anos e divido a
+              rotina entre o ensino médio e o curso de Desenvolvimento de
+              Sistemas no SENAI. Lá aprendi os primeiros fundamentos de
+              programação e hoje já consigo desenvolver um website, mesmo que
+              simples.
+            </p>
+            <p>
+              Atualmente, já sou <strong>contratado pela Goodyear</strong>.
+            </p>
+            <p>
+              Meu objetivo é seguir na área e ir cada vez mais fundo no ramo da
+              tecnologia, porque ela é o futuro, e já estamos vivendo nele.
+            </p>
+            <p>
+              Fora das telas de estudo, gosto de jogar futebol, treinar na
+              academia e não dispenso uma boa partida de video game. Acredito
+              que o equilíbrio pode me levar longe.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção projetos (3) -->
+      <section id="projetos">
+        <h2>Projetos</h2>
+        <p>
+          Ao longo do curso já realizei diversas atividades, mas, até aqui, dois
+          projetos se destacam. Um terceiro já está a caminho.
+        </p>
+        <div class="projetosCards">
+          <div class="card cardDestaque">
+            <img src="imagens/apr.png" alt="Tela do Sistema APR" />
+            <h3>Sistema APR</h3>
+            <p>
+              Sistema de Análise Preliminar de Risco desenvolvido em equipe no
+              SENAI. Permite registrar e organizar análises de risco de
+              atividades, centralizando informações que antes ficavam no papel.
+            </p>
+            <p>Tecnologias: Laravel | PHP | HTML | CSS | JavaScript</p>
+            <a href="https://github.com/CaioCaminoto/sistema-apr" target="_blank" class="botao">Veja agora</a>
+          </div>
+
+          <div class="card">
+            <img src="imagens/portifolio.png" alt="Tela do portfólio pessoal" />
+            <h3>Portfólio pessoal</h3>
+            <p>
+              Este site! Desenvolvido como Projeto Integrador para apresentar
+              meus projetos, habilidades e interesses. Responsivo e com versão
+              para impressão.
+            </p>
+            <p>Tecnologias: HTML | CSS</p>
+            <!-- Trocar pelo link do repositório do portfólio quando ele existir -->
+            <a href="https://github.com/CaioCaminoto" target="_blank" class="botao">Veja agora</a>
+          </div>
+          <div class="card cardBreve">
+            <h3>Em breve</h3>
+            <p>
+              Projeto back-end em desenvolvimento na disciplina do professor
+              Diogo, utilizando o framework Laravel. Novidades por aqui em
+              breve!
+            </p>
+            <p>Tecnologias: Laravel | PHP</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção habilidades (4) -->
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <h3>Linguagens</h3>
+        <ul class="habilidadesLista">
+          <li class="habilidade"><img src="imagens/html.svg" alt="" /> HTML</li>
+          <li class="habilidade"><img src="imagens/css.svg" alt="" /> CSS</li>
+          <li class="habilidade"><img src="imagens/javascript.svg" alt="" /> JavaScript</li>
+          <li class="habilidade"><img src="imagens/php.svg" alt="" /> PHP</li>
+          <li class="habilidade"><img src="imagens/python.svg" alt="" /> Python</li>
+        </ul>
+        <h3>Frameworks</h3>
+        <ul class="habilidadesLista">
+          <li class="habilidade"><img src="imagens/laravel.svg" alt="" /> Laravel</li>
+        </ul>
+        <h3>Ferramentas</h3>
+        <ul class="habilidadesLista">
+          <li class="habilidade"><img src="imagens/vscode.svg" alt="" /> VS Code</li>
+          <li class="habilidade"><img src="imagens/git.svg" alt="" /> Git</li>
+          <li class="habilidade"><img src="imagens/github.svg" alt="" /> GitHub</li>
+          <li class="habilidade"><img src="imagens/figma.svg" alt="" /> Figma</li>
+        </ul>
+      </section>
+
+      <!-- Seção interesses (5) -->
+      <section id="interesses">
+        <h2>Meus interesses</h2>
+        <p>Um pouco do que eu gosto de fazer em meu tempo livre.</p>
+        <div class="interessesCards">
+          <div class="interesse">
+            <img src="imagens/futebol.jpeg" alt="Bola de futebol na rede do gol" />
+            <h3>Futebol</h3>
+            <p>Gosto de jogar futebol, principalmente com os amigos.</p>
+          </div>
+          <div class="interesse">
+            <img src="imagens/video-game.jpeg" alt="Duas pessoas jogando video game" />
+            <h3>Video game</h3>
+            <p>Assim como o futebol, também é melhor com os amigos.</p>
+          </div>
+          <div class="interesse">
+            <img src="imagens/codigos.jpeg" alt="Tela de computador com linhas de código" />
+            <h3>Programação</h3>
+            <p>Treinar programação também é bem interessante.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção contato (6) -->
+      <section id="contato">
+        <h2>Contato</h2>
+        <p>Gostou do meu portfólio? Vamos conversar!</p>
+        <div class="contatoCards">
+          <div class="contato">
+            <h3>Meu LinkedIn</h3>
+            <img src="imagens/perfil_linkedin.jpeg" alt="Minha foto do LinkedIn" />
+            <a href="https://www.linkedin.com/in/caio-araujo-a66681410/" target="_blank">Meu LinkedIn</a>
+          </div>
+          <div class="contato">
+            <h3>Meu GitHub</h3>
+            <img src="imagens/perfil_github.jpeg" alt="Minha foto do GitHub" />
+            <a href="https://github.com/CaioCaminoto" target="_blank">Meu GitHub</a>
+          </div>
+          <div class="contato">
+            <h3>Meu Instagram</h3>
+            <img src="imagens/perfil_instagram.jpeg" alt="Minha foto do Instagram" />
+            <a href="https://www.instagram.com/caio_caminoto/" target="_blank">Meu Instagram</a>
+          </div>
+        </div>
+        <div class="contatoBotoes">
+          <a href="mailto:caioaccorrea@gmail.com" class="botao" target="_blank">Me mande um e-mail </a>
+          <a href="imagens/curriculo-caio.pdf" download class="botao botaoSecundario">Baixar currículo</a>
+          <button onclick="window.print()" class="botao botaoSecundario">Imprimir / salvar em PDF</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Caio Araújo Caminoto Corrêa. Todos os direitos reservados.</p>
+      <p>Desenvolvido com HTML e CSS como Projeto do SENAI.</p>
+    </footer>
+  </body>
+</html>
